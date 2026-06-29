@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:padding="16dp"
+    android:background="@drawable/bg_pet_card"
+    android:elevation="2dp">
+
+    <!-- Pet Image -->
+    <ImageView
+        android:id="@+id/imgPet"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_paw_placeholder"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <!-- Pet Name -->
+    <TextView
+        android:id="@+id/txtPetName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:text="Mochi"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2D2D2D"
+        app:layout_constraintStart_toEndOf="@id/imgPet"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/imgHeart"/>
+
+    <!-- Breed • Age -->
+    <TextView
+        android:id="@+id/txtBreedAge"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="2dp"
+        android:text="Golden Retriever • 2 years"
+        android:textSize="13sp"
+        android:textColor="#757575"
+        app:layout_constraintStart_toEndOf="@id/imgPet"
+        app:layout_constraintTop_toBottomOf="@id/txtPetName"
+        app:layout_constraintEnd_toStartOf="@id/imgHeart"/>
+
+    <!-- Gender + Status chips -->
+    <LinearLayout
+        android:id="@+id/chipRow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toEndOf="@id/imgPet"
+        app:layout_constraintTop_toBottomOf="@id/txtBreedAge"
+        app:layout_constraintEnd_toStartOf="@id/imgHeart">
+
+        <TextView
+            android:id="@+id/txtGender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="Male"
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="@drawable/chip_gender"/>
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available"
+            android:textSize="12sp"
+            android:textColor="#2E7D32"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="@drawable/chip_status_available"/>
+
+    </LinearLayout>
+
+    <!-- Heart icon -->
+    <ImageView
+        android:id="@+id/imgHeart"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_heart_outline"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

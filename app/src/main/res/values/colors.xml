@@ -2,4 +2,14 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="ig_blue">#4F5BD5</color>
+    <color name="ig_purple">#833AB4</color>
+    <color name="ig_magenta">#C13584</color>
+    <color name="ig_pink">#DD2A7B</color>
+    <color name="ig_orange">#F58529</color>
+    <color name="ig_yellow">#FEDA77</color>
+
+    <color name="ig_accent">#DD2A7B</color>
+    <color name="ig_icon_bg">#FCE4EC</color>
+    <color name="screen_bg">#F7F4FA</color>
 </resources>

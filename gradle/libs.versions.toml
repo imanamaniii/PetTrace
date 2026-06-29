@@ -8,6 +8,9 @@ material = "1.14.0"
 activity = "1.13.0"
 constraintlayout = "2.2.1"
 
+# Firebase
+googleServices = "4.4.3"
+
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
@@ -20,3 +23,5 @@ constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayo
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 
+# Firebase Google Services Plugin
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
